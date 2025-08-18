@@ -30,6 +30,7 @@ mod constraint_poster;
 mod cumulative;
 mod disjunctive;
 mod element;
+mod tree;
 
 use std::num::NonZero;
 
