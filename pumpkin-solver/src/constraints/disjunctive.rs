@@ -248,6 +248,21 @@ fn compute_edge_finding_explanations<Var: IntegerVariable + 'static>(
     reason
 }
 
+fn compute_naive_explanation<Var: IntegerVariable + 'static>(
+    theta_tasks: &Vec<&Var>,
+    context: &PropagationContextMut,
+)->PropositionalConjunction{
+    let mut reason = PropositionalConjunction::new(vec![]);
+
+
+    for t in theta_tasks {
+        let lb = t.lower_bound(context.assignments);
+        let ub = t.upper_bound(context.assignments);
+        reason.add(predicate![t >= lb]);
+        reason.add(predicate![t <= ub]);
+    }
+    reason
+}
 fn edge_finding<Var: IntegerVariable + 'static> (
     tasks_init: &Vec<DisjunctiveTask<Var>>,
     context: &mut PropagationContextMut,
@@ -264,7 +279,7 @@ fn edge_finding<Var: IntegerVariable + 'static> (
     let mut j = deque.pop_front().unwrap();
     let mut lct_j;
 
-    let explanation_type = ExplanationType::Naive; //manually set explanation type here
+    let explanation_type = ExplanationType::Overload; //manually set explanation type here
 
     while deque.len() > 0 {
         lct_j = j.0.upper_bound(context.assignments) + j.1;
@@ -272,18 +287,11 @@ fn edge_finding<Var: IntegerVariable + 'static> (
             //conflict handling here
             match explanation_type {
                 ExplanationType::Naive => {
-                    let theta_tasks = tree.get_all_theta()
+                    let theta_tasks: Vec<&Var> = tree.get_all_theta()
                         .into_iter()
-                        .map(|(t, _, _)| t) // take the start var
-                        .collect::<Vec<_>>();
-
-                    let mut reason = PropositionalConjunction::new(vec![]);
-                    for t in theta_tasks {
-                        let lb = t.lower_bound(context.assignments);
-                        let ub = t.upper_bound(context.assignments);
-                        reason.add(predicate![t >= lb]);
-                        reason.add(predicate![t <= ub]);
-                    }
+                        .map(|(t, _, _)| t)
+                        .collect();
+                    let reason = compute_naive_explanation(&theta_tasks, context);
                     return Err(Inconsistency::Conflict(reason));
                 }
                 ExplanationType::EdgeFinding |  ExplanationType::Overload =>{
@@ -302,14 +310,13 @@ fn edge_finding<Var: IntegerVariable + 'static> (
                 if new_lb > var.lower_bound(context.assignments) {
                     match explanation_type {
                         ExplanationType::Naive | ExplanationType::Overload => {
-                            let mut reason = PropositionalConjunction::new(vec![]);
-                            for (t, _, _) in tree.get_all_theta() {
-                                let lb = t.lower_bound(context.assignments);
-                                let ub = t.upper_bound(context.assignments);
-                                reason.add(predicate![t >= lb]);
-                                reason.add(predicate![t <= ub]);
-                            }
-                            // add pruned task as well
+                            let theta_tasks: Vec<&Var> = tree.get_all_theta()
+                                .into_iter()
+                                .map(|(t, _, _)| t)
+                                .collect();
+                            let mut reason = compute_naive_explanation(&theta_tasks, context);
+                            
+                            // Add the pruned task's current domain
                             let lb = var.lower_bound(context.assignments);
                             let ub = var.upper_bound(context.assignments);
                             reason.add(predicate![var >= lb]);
