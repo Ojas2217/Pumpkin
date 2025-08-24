@@ -19,7 +19,7 @@ for i in "${!JOBS[@]}"; do
   j=${JOBS[$i]}
   m=${MACHINES[$i]}
   
-  for t in $(seq 1 $NUM_TESTS); do
+  for t in $(seq 7 $NUM_TESTS); do
     FILENAME="${PREFIX}_j${j}m${m}_${t}.dzn"
     INPUT_PATH="${INPUT_DIR}/${FILENAME}"
     OUTPUT_PATH="${OUTPUT_DIR}/output_j${j}m${m}_${t}_ef.txt"

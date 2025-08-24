@@ -17,11 +17,12 @@ for i in $(seq 1 $NUM_TESTS); do
   FILENAME=$(printf "la%02d" "$i")
   FILENAMEDZN="${FILENAME}.dzn"
   INPUT_PATH="${INPUT_DIR}/${FILENAMEDZN}"
-  OUTPUT_PATH="${OUTPUT_DIR}/output_${FILENAME}_overload.txt"
+  OUTPUT_PATH="${OUTPUT_DIR}/output_${FILENAME}_decomposition.txt"
 
   if [[ -f "$INPUT_PATH" ]]; then
     echo "Running test: $FILENAME"
     minizinc -s -a -t 1200000 -o "$OUTPUT_PATH" --output-time --solver "$SOLVER" "$MODEL" "$INPUT_PATH"
+
   else
     echo "File not found: $INPUT_PATH"
   fi

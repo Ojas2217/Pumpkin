@@ -1,0 +1,4140 @@
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=229
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=230
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=2273
+%%%mzn-stat: engineStatisticsNumDecisions=229
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=669
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=98
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 2273
+661 733 820 915 1000
+1057 1074 1134 1183 1247
+  6 330 350 420 723
+  0  59  81 2018 2058
+1138 1229 1307 1519 1579
+944 977 1062 1127 2113
+367 425 496 598 2261
+  8 981 1385 1462 1517
+1302 2004 2089 2138 2205
+611 837 855 946 1569
+% time elapsed: 0.42 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=483
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=485
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=2220
+%%%mzn-stat: engineStatisticsNumDecisions=483
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=1150
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=185
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 2220
+130 226 823 958 1165
+  0  60 176 278 1091
+ 16 666 686 759 1026
+ 94 153 181 308 707
+ 59 1040 1121 1146 1213
+686 714 759 984 1554
+390 447 1423 1565 1941
+ 98 852 958 1862 2001
+169 564 1967 2041 2213
+1443 1810 1827 1917 1944
+% time elapsed: 0.52 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=725
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=728
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=2174
+%%%mzn-stat: engineStatisticsNumDecisions=725
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=1633
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=290
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 2174
+1724 1798 1888 1983 2049
+ 73 908 1026 1580 1619
+  0  63 1233 1576 2039
+582 1943 1985 2031 2065
+ 24 127 201 226 399
+ 31  79 228 1796 1874
+  3 263 424 461 495
+1766 1785 1872 1974 2104
+265 374 504 1142 2167
+420 1435 1472 1850 1888
+% time elapsed: 0.64 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=928
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=932
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=1961
+%%%mzn-stat: engineStatisticsNumDecisions=928
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=2183
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=374
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 1961
+  6 154 241 363 548
+  0 353 751 840 1465
+196 392 1406 1432 1540
+570 783 838 907 1360
+ 84 646 719 1388 1778
+  0  28  73  78 196
+101 154 242 336 803
+ 36 109 225 279 1923
+  0 258 341 381 429
+279 428 445 541 568
+% time elapsed: 0.74 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=1194
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=1199
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=1956
+%%%mzn-stat: engineStatisticsNumDecisions=1194
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=2628
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=474
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 1956
+  6 300 396 557 635
+557 594 638 686 1902
+374 420 472 1415 1519
+  0  65 137 212 1860
+ 70 109 356 437 1272
+  0 585 865 1246 1356
+ 74 486 1003 1044 1119
+ 10 1688 1775 1808 1863
+  3  84 169 228 389
+321 386 403 562 1454
+% time elapsed: 0.85 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=1437
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=1443
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=1950
+%%%mzn-stat: engineStatisticsNumDecisions=1437
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=3191
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=575
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 1950
+ 26 110 199 323 389
+343 350 400 482 1142
+272 688 1726 1771 1868
+826 892 1038 1108 1584
+155 241 449 494 1342
+ 17  63 1610 1615 1757
+  5 164 235 294 455
+1401 1416 1523 1780 1912
+192 267 350 1706 1794
+ 23 103 197 1729 1835
+% time elapsed: 0.96 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=1683
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=1690
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=1944
+%%%mzn-stat: engineStatisticsNumDecisions=1683
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=3680
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=667
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 1944
+  0  75 162 1516 1582
+658 818 881 939 1275
+169 334 1703 1728 1826
+ 15  74 116 260 1777
+281 432 522 551 1916
+144 611 1533 1546 1816
+371 565 649 687 736
+  6  18 428 461 560
+308 882 965 1006 1063
+105 179 199 314 341
+% time elapsed: 1.07 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=1917
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=1925
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=1937
+%%%mzn-stat: engineStatisticsNumDecisions=1917
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=4208
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=750
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 1937
+  1 146 444 539 615
+167 262 297 460 649
+339 1578 1598 1659 1866
+ 75 162 184 234 277
+578 605 678 703 727
+  0  30  83  89 175
+233 856 1525 1667 1698
+1056 1068 1176 1209 1899
+  0  50 167 357 437
+ 67 1148 1177 1320 1696
+% time elapsed: 1.16 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=2117
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=2126
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=1931
+%%%mzn-stat: engineStatisticsNumDecisions=2117
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=4738
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=831
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 1931
+188 283 578 673 760
+393 412 495 543 582
+106 328 348 370 843
+  0  64 752 798 849
+233 256 387 415 467
+495 576 706 712 1061
+137 191 266 484 962
+921 974 1101 1145 1200
+147 1236 1319 1361 1409
+1144 1209 1789 1880 1908
+% time elapsed: 1.26 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=2372
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=2382
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=1907
+%%%mzn-stat: engineStatisticsNumDecisions=2372
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=5202
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=959
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 1907
+ 94 650 739 839 965
+ 25  30 178 228 699
+286 358 378 423 839
+ 29 486 505 1006 1061
+ 34 670 1112 1588 1879
+326 378 481 1721 1821
+125 178 249 367 462
+257 273 418 1237 1835
+517 625 753 814 1185
+  0  65 883 979 1661
+% time elapsed: 1.40 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=2529
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=2540
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=1906
+%%%mzn-stat: engineStatisticsNumDecisions=2529
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=5745
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1042
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 1906
+  0 137 224 325 391
+ 34  54  89 179 388
+156 202 222 243 340
+  7 106 162 266 414
+ 68 243 323 348 372
+455 490 539 554 730
+1612 1755 1826 1863 1894
+459 472 559 632 718
+102 223 442 1189 1381
+ 24  89 400 490 524
+% time elapsed: 1.50 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=2740
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=2752
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=1905
+%%%mzn-stat: engineStatisticsNumDecisions=2740
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=6120
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1109
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 1905
+  0 671 758 982 1160
+345 585 623 685 1591
+1250 1375 1628 1752 1850
+ 34 842 863 922 1112
+1433 1734 1828 1853 1877
+197 1264 1656 1706 1809
+ 93 1713 1784 1821 1893
+ 17  61 154 187 242
+856 905 988 1098 1692
+156 225 438 1116 1143
+% time elapsed: 1.57 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=2978
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=2991
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=1902
+%%%mzn-stat: engineStatisticsNumDecisions=2978
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=6595
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1198
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 1902
+840 955 1103 1198 1264
+ 21  26  61 324 403
+764 810 830 855 1560
+529 592 635 681 1844
+1440 1751 1825 1850 1874
+253 299 752 1252 1604
+1364 1576 1782 1852 1881
+ 30  69 415 948 1459
+1394 1443 1526 1566 1629
+1114 1347 1623 1791 1819
+% time elapsed: 1.67 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=3257
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=3271
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=0
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=0
+%%%mzn-stat: objective=1897
+%%%mzn-stat: engineStatisticsNumDecisions=3257
+%%%mzn-stat: engineStatisticsNumConflicts=0
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=7121
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1336
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=0
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=0
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=0
+%%%mzn-stat-end
+makespan = 1897
+ 39 113 206 301 1306
+ 22  29  65 460 826
+933 979 1223 1375 1483
+572 1546 1567 1615 1670
+559 582 655 709 740
+911 944 1636 1736 1814
+501 554 890 1383 1770
+349 655 742 1649 1752
+367 999 1554 1632 1711
+ 31 187 304 754 781
+% time elapsed: 1.82 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=3471
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=3486
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=9
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0.0025817555938037868
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=9
+%%%mzn-stat: objective=1896
+%%%mzn-stat: engineStatisticsNumDecisions=3471
+%%%mzn-stat: engineStatisticsNumConflicts=1
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=7688
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1428
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=10
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=9
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=5
+%%%mzn-stat-end
+makespan = 1896
+ 37 109 204 299 365
+  4  26  61 109 309
+197 243 263 300 397
+196 313 332 381 415
+1345 1623 1724 1752 1816
+189 255 392 1096 1174
+  8  65 138 640 870
+ 10 703 1317 1437 1858
+1293 1350 1495 1659 1828
+  2 335 402 535 1073
+% time elapsed: 1.93 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=3689
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=3713
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=9
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0.016698087799622948
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=18
+%%%mzn-stat: objective=1882
+%%%mzn-stat: engineStatisticsNumDecisions=3697
+%%%mzn-stat: engineStatisticsNumConflicts=1
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=8148
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1506
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=10
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=9
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=5
+%%%mzn-stat-end
+makespan = 1882
+  0  72 159 1062 1138
+149 261 301 1022 1153
+ 86 160 181 204 301
+  1  60  80 443 480
+595 639 799 1640 1810
+ 80 159 296 312 1799
+352 422 515 554 1571
+274 362 1735 1787 1844
+ 60 663 746 786 834
+110 187 405 527 717
+% time elapsed: 2.02 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=3885
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=3919
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=9
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0.029599387598877265
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=27
+%%%mzn-stat: objective=1879
+%%%mzn-stat: engineStatisticsNumDecisions=3902
+%%%mzn-stat: engineStatisticsNumConflicts=1
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=8631
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1620
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=10
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=0
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=9
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=5
+%%%mzn-stat-end
+makespan = 1879
+ 55 127 214 527 901
+ 56 591 648 765 956
+  5  51 131 259 374
+ 14 102 121 204 441
+  0 1501 1574 1603 1628
+ 15 419 469 474 1743
+ 74 466 552 589 1843
+ 26  40 149 1727 1841
+250 1599 1682 1793 1845
+1031 1682 1699 1811 1856
+% time elapsed: 2.14 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=4069
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=4114
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0.06903257170636849
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=86
+%%%mzn-stat: objective=1800
+%%%mzn-stat: engineStatisticsNumDecisions=4096
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=9257
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1692
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1800
+ 17 104 205 300 368
+ 52 102 191 247 309
+ 89 137 157 292 389
+  0  83 107 153 188
+ 11  52 182 207 434
+  0  59 173 231 366
+239 297 443 480 514
+ 40 526 700 1058 1725
+1020 1069 1340 1498 1793
+449 552 573 663 692
+% time elapsed: 2.22 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=4214
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=4298
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0.38878548161935783
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=145
+%%%mzn-stat: objective=1646
+%%%mzn-stat: engineStatisticsNumDecisions=4279
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=9734
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1754
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1646
+ 17 108 205 300 368
+103 156 195 258 309
+ 89 136 160 297 394
+  3  68 136 182 216
+  2  38 198 364 409
+  0  63 129 231 366
+243 296 463 503 533
+303 1319 1426 1459 1515
+1240 1293 1419 1573 1639
+460 525 575 674 702
+% time elapsed: 2.30 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=4358
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=4482
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0.7106202588130299
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=203
+%%%mzn-stat: objective=1645
+%%%mzn-stat: engineStatisticsNumDecisions=4462
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=10234
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1816
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1645
+ 31 105 205 300 366
+ 23  28 192 259 325
+103 149 174 293 390
+  1  99 118 169 222
+  0  29 169 301 416
+  0  60 190 211 373
+240 293 448 505 534
+349 1127 1495 1540 1607
+1064 1371 1454 1499 1630
+465 539 556 646 679
+% time elapsed: 2.37 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=4524
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=4685
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=0.951334044823906
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=261
+%%%mzn-stat: objective=1557
+%%%mzn-stat: engineStatisticsNumDecisions=4664
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=10750
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1883
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1557
+ 20 106 205 301 368
+  0  36 194 257 370
+ 92 142 162 298 399
+  1  71  99 149 183
+ 18  79 181 337 428
+  8  61 168 231 379
+242 295 468 505 534
+490 547 788 1204 1477
+1157 1260 1343 1420 1550
+462 527 544 663 690
+% time elapsed: 2.45 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=4639
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=4838
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=1.2112443158329889
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=319
+%%%mzn-stat: objective=1514
+%%%mzn-stat: engineStatisticsNumDecisions=4816
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=11238
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=1941
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1514
+ 32 105 205 300 366
+ 41  54 194 245 356
+104 150 174 295 392
+  0  93 112 158 195
+ 13 101 247 326 397
+  0  59 104 229 377
+242 295 443 502 533
+  1  14 114 571 1418
+1195 1298 1381 1459 1507
+460 526 543 644 671
+% time elapsed: 2.52 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=4782
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=5020
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=1.4272908366533865
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=377
+%%%mzn-stat: objective=1513
+%%%mzn-stat: engineStatisticsNumDecisions=4997
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=11664
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2000
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1513
+ 20 104 205 302 368
+ 89 102 191 252 352
+ 92 138 174 298 398
+  0  83 108 168 215
+ 48  94 168 203 413
+  0  59 176 228 371
+244 297 456 503 534
+ 76 620 1045 1415 1475
+1103 1152 1310 1350 1402
+460 525 542 649 697
+% time elapsed: 2.58 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=4917
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=5190
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=1.6358381502890174
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=435
+%%%mzn-stat: objective=1508
+%%%mzn-stat: engineStatisticsNumDecisions=5166
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=12134
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2061
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1508
+ 24 104 205 300 366
+  0  32 194 258 330
+ 96 152 173 301 398
+  0 112 135 181 215
+ 77 100 218 306 437
+  2  59 187 228 379
+242 295 448 505 534
+ 34 1151 1250 1287 1464
+1061 1283 1369 1409 1501
+462 538 569 667 694
+% time elapsed: 2.66 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=5037
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=5349
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=1.8274443821275004
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=493
+%%%mzn-stat: objective=1504
+%%%mzn-stat: engineStatisticsNumDecisions=5324
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=12563
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2116
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1504
+ 17 105 205 301 367
+ 83 159 194 260 299
+ 89 135 160 302 399
+  0  59  89 135 181
+ 48  72 262 367 399
+  6  59 161 169 374
+243 296 444 491 529
+  5 618 749 782 1466
+1092 1248 1331 1409 1458
+464 550 568 671 698
+% time elapsed: 2.72 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=5161
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=5510
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=2.025589836660617
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=551
+%%%mzn-stat: objective=1502
+%%%mzn-stat: engineStatisticsNumDecisions=5484
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=13028
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2175
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1502
+ 23 109 206 301 368
+ 39  84 196 262 359
+ 95 141 172 300 397
+  2  61  88 189 223
+  0  23 161 413 437
+  0  64 177 231 367
+244 297 443 481 534
+ 23 598 871 944 1464
+1031 1080 1271 1416 1476
+450 515 572 673 700
+% time elapsed: 2.79 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=5293
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=5678
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=2.1754138781261005
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=609
+%%%mzn-stat: objective=1501
+%%%mzn-stat: engineStatisticsNumDecisions=5651
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=13475
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2235
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1501
+ 17 108 205 301 367
+126 160 195 262 350
+ 93 139 174 300 398
+  2  65 132 178 222
+ 78 101 232 326 436
+  1  61 106 216 368
+243 296 446 483 516
+  2  14 103 1408 1463
+1094 1284 1367 1408 1472
+451 549 570 660 687
+% time elapsed: 2.86 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=5436
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=5862
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=2.360457181849198
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=667
+%%%mzn-stat: objective=1495
+%%%mzn-stat: engineStatisticsNumDecisions=5834
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=13946
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2296
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1495
+ 18 109 205 301 368
+ 83  88 196 245 300
+ 97 143 169 297 394
+  5  69 117 163 207
+ 41  68 192 276 435
+  4  64 192 198 370
+244 297 445 491 534
+ 64 1200 1291 1324 1457
+1031 1192 1277 1355 1428
+453 521 556 655 702
+% time elapsed: 2.93 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=5562
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=6024
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=2.5068061088977425
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=725
+%%%mzn-stat: objective=1494
+%%%mzn-stat: engineStatisticsNumDecisions=5995
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=14381
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2351
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1494
+ 17 106 205 300 368
+ 14 100 193 252 367
+ 90 137 158 294 392
+  2  61  87 136 179
+ 24  58 196 252 418
+ 11  61 147 171 366
+241 295 443 500 531
+ 71 543 656 755 1456
+1236 1285 1368 1408 1466
+449 518 535 625 677
+% time elapsed: 3.00 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=5680
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=6179
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=2.6669363974753195
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=783
+%%%mzn-stat: objective=1461
+%%%mzn-stat: engineStatisticsNumDecisions=6149
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=14830
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2405
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1461
+ 17 104 205 300 366
+149 155 191 261 332
+ 89 135 170 302 399
+  0  60  79 135 224
+  3  26 269 386 437
+  1  59 154 170 366
+239 294 447 484 528
+137 694 781 1368 1423
+1041 1155 1245 1291 1371
+463 550 571 666 702
+% time elapsed: 3.06 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=5801
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=6337
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=2.7964336436799746
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=841
+%%%mzn-stat: objective=1459
+%%%mzn-stat: engineStatisticsNumDecisions=6306
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=15284
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2470
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1459
+ 20 109 207 302 368
+ 20  35 196 246 304
+106 154 174 302 399
+  0 105 124 170 204
+ 57 101 174 358 437
+  5  59 104 223 369
+244 297 443 480 517
+  2  14 510 554 1421
+1101 1168 1251 1291 1339
+452 550 567 659 702
+% time elapsed: 3.15 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=5903
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=6475
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=2.9525868725868727
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=899
+%%%mzn-stat: objective=1458
+%%%mzn-stat: engineStatisticsNumDecisions=6443
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=15734
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2528
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1458
+ 17 109 205 300 368
+ 16  64 196 244 292
+108 154 174 297 399
+  5 108 127 173 207
+ 71 101 175 389 437
+  3  64 200 212 366
+244 297 444 481 514
+  2  14 428 592 1420
+1020 1069 1246 1286 1451
+449 515 532 622 650
+% time elapsed: 3.22 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=6014
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=6626
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=59
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=3.0802897675822516
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=957
+%%%mzn-stat: objective=1456
+%%%mzn-stat: engineStatisticsNumDecisions=6593
+%%%mzn-stat: engineStatisticsNumConflicts=2
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=16174
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2581
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=7.5
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=12
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=21
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=1.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1456
+ 23 107 206 301 367
+ 15  37 194 250 374
+ 97 143 174 295 392
+  1  72 112 163 209
+ 39 101 262 323 395
+  3  62 107 197 369
+242 295 468 505 534
+  2  14 480 570 1418
+1035 1126 1250 1290 1449
+452 533 558 663 690
+% time elapsed: 3.28 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=6145
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=6792
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=77
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=3.201560659599529
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=1033
+%%%mzn-stat: objective=1448
+%%%mzn-stat: engineStatisticsNumDecisions=6758
+%%%mzn-stat: engineStatisticsNumConflicts=3
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=16666
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2642
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=11.666666666666666
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=20
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.3333333333333335
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.666666666666666
+%%%mzn-stat-end
+makespan = 1448
+ 17 104 206 301 367
+  0  86 191 257 373
+102 148 168 301 398
+  0  62  92 173 210
+  8  95 172 207 430
+  2  59 174 231 382
+243 296 451 491 530
+597 610 707 748 1410
+1044 1105 1245 1295 1402
+465 532 551 641 669
+% time elapsed: 3.36 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=6262
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=6947
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=77
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=3.3873614509860372
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=1101
+%%%mzn-stat: objective=1447
+%%%mzn-stat: engineStatisticsNumDecisions=6912
+%%%mzn-stat: engineStatisticsNumConflicts=3
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=17149
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2700
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=11.666666666666666
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=20
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.3333333333333335
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.666666666666666
+%%%mzn-stat-end
+makespan = 1447
+ 19 105 205 302 368
+  2  45 192 261 324
+ 91 137 171 294 391
+  1  84 103 149 194
+ 51  75 157 183 396
+  0  60 173 230 378
+240 293 466 503 534
+307 1030 1309 1342 1409
+1127 1176 1259 1333 1388
+469 555 572 662 689
+% time elapsed: 3.43 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=6401
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=7124
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=94
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=3.526670409882089
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=1186
+%%%mzn-stat: objective=1405
+%%%mzn-stat: engineStatisticsNumDecisions=7088
+%%%mzn-stat: engineStatisticsNumConflicts=4
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=17613
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2759
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=13.75
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=6
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.25
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=19.25
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.25
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1405
+ 21 104 205 300 366
+  0 105 191 247 374
+ 93 144 172 292 389
+  0  64 114 160 198
+ 60  89 164 200 389
+ 12  59 109 230 377
+239 294 451 488 532
+ 91 657 751 873 931
+1115 1164 1247 1347 1398
+467 532 549 639 666
+% time elapsed: 3.50 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=6523
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=7305
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=94
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=3.82984257357974
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=1270
+%%%mzn-stat: objective=1403
+%%%mzn-stat: engineStatisticsNumDecisions=7268
+%%%mzn-stat: engineStatisticsNumConflicts=4
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=18089
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2824
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=13.75
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=6
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.25
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=19.25
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.25
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1403
+ 17 104 206 301 368
+  0 105 191 250 357
+ 94 140 162 292 389
+  0  85 109 155 202
+  8  53 160 191 389
+  2  59 104 215 372
+239 292 454 497 534
+357 551 638 819 895
+1045 1108 1301 1348 1396
+455 520 547 639 666
+% time elapsed: 3.58 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=6642
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=7469
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=94
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=4.058508501807471
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=1354
+%%%mzn-stat: objective=1402
+%%%mzn-stat: engineStatisticsNumDecisions=7431
+%%%mzn-stat: engineStatisticsNumConflicts=4
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=18503
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2888
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=13.75
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=6
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.25
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=19.25
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.25
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1402
+ 29 104 205 300 366
+  2  38 191 256 368
+101 147 174 292 389
+  0  97 119 165 207
+ 71 100 173 199 420
+  8  59 108 229 368
+239 292 443 481 524
+ 14 536 1086 1225 1309
+1175 1224 1307 1347 1395
+452 520 543 654 682
+% time elapsed: 3.66 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=6766
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=7647
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=94
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=4.2975022884791425
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=1438
+%%%mzn-stat: objective=1358
+%%%mzn-stat: engineStatisticsNumDecisions=7608
+%%%mzn-stat: engineStatisticsNumConflicts=4
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=18960
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=2952
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=13.75
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=6
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.25
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=19.25
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.25
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12
+%%%mzn-stat-end
+makespan = 1358
+ 24 104 205 300 366
+  6  45 191 261 374
+ 96 150 174 292 389
+  0  81 113 159 197
+ 56  98 171 196 419
+ 12  59 106 231 366
+239 293 448 485 514
+187 593 693 726 790
+1028 1166 1250 1290 1351
+449 519 548 667 695
+% time elapsed: 3.74 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=6884
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=7811
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=113
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=4.50748943797209
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=1541
+%%%mzn-stat: objective=1357
+%%%mzn-stat: engineStatisticsNumDecisions=7771
+%%%mzn-stat: engineStatisticsNumConflicts=5
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=19433
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3024
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=15.2
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.2
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=19.2
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.6
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 1357
+ 17 104 205 301 368
+  0 102 191 240 291
+ 95 141 163 292 389
+  0  82 109 155 203
+  5  30 163 189 389
+  0  59 104 213 371
+239 292 458 495 533
+453 548 637 861 923
+1048 1119 1247 1298 1350
+454 519 545 641 668
+% time elapsed: 3.83 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=6975
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=7952
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=113
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=4.823943661971831
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=1638
+%%%mzn-stat: objective=1353
+%%%mzn-stat: engineStatisticsNumDecisions=7911
+%%%mzn-stat: engineStatisticsNumConflicts=5
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=19883
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3084
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=15.2
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.2
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=19.2
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.6
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 1353
+ 17 104 205 300 366
+  1  42 191 245 301
+ 89 135 155 292 389
+  0  86 109 155 208
+ 58  82 157 199 391
+  9  59 104 223 366
+239 295 443 505 534
+ 23 1083 1170 1203 1258
+1034 1083 1258 1298 1346
+449 519 536 645 697
+% time elapsed: 3.90 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=7085
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=8118
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=113
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=5.127371273712737
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=1735
+%%%mzn-stat: objective=1339
+%%%mzn-stat: engineStatisticsNumDecisions=8076
+%%%mzn-stat: engineStatisticsNumConflicts=5
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=20284
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3139
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=15.2
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.2
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=19.2
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.6
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 1339
+ 17 104 205 300 368
+  6  37 191 248 303
+ 89 135 155 292 389
+  0  87 109 157 211
+ 43  79 166 191 396
+  7  59 104 225 367
+239 293 445 487 518
+633 913 1010 1188 1246
+1109 1161 1244 1284 1332
+450 519 570 660 687
+% time elapsed: 3.97 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=7173
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=8260
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=113
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=5.432445520581114
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=1832
+%%%mzn-stat: objective=1282
+%%%mzn-stat: engineStatisticsNumDecisions=8217
+%%%mzn-stat: engineStatisticsNumConflicts=5
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=20723
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3192
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=15.2
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.2
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=19.2
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.6
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 1282
+ 17 104 205 300 367
+  4  59 191 249 372
+ 90 136 156 292 389
+  0  95 114 160 203
+  9  32 158 194 430
+  9  59 108 231 366
+239 292 448 505 534
+596 623 712 1045 1244
+1020 1069 1152 1192 1240
+467 545 570 660 687
+% time elapsed: 4.03 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=7273
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=8413
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=113
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=5.715559253536194
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=1928
+%%%mzn-stat: objective=1281
+%%%mzn-stat: engineStatisticsNumDecisions=8369
+%%%mzn-stat: engineStatisticsNumConflicts=5
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=21157
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3245
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=15.2
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.2
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=19.2
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.6
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 1281
+ 30 104 205 300 368
+  6 112 191 241 331
+108 154 174 292 389
+  0  60 119 166 203
+ 25  49 178 203 421
+  1  59 104 228 366
+239 297 467 504 533
+476 669 1047 1080 1135
+1036 1085 1168 1226 1274
+467 532 549 670 700
+% time elapsed: 4.09 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=7379
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=8572
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=113
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=5.9790013999066725
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=2023
+%%%mzn-stat: objective=1253
+%%%mzn-stat: engineStatisticsNumDecisions=8527
+%%%mzn-stat: engineStatisticsNumConflicts=5
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=21629
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3312
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=15.2
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.2
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=19.2
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.6
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 1253
+ 19 104 207 302 368
+  2  85 191 240 374
+ 91 140 172 292 389
+  0  63 116 163 203
+ 16  39 160 197 420
+  7  59 111 221 373
+239 292 456 493 534
+522 577 700 784 839
+1024 1073 1156 1196 1246
+465 531 548 639 666
+% time elapsed: 4.17 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=7495
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=8739
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=129
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=6.201968188579929
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=2134
+%%%mzn-stat: objective=1250
+%%%mzn-stat: engineStatisticsNumDecisions=8693
+%%%mzn-stat: engineStatisticsNumConflicts=6
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=22050
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3369
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.166666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.6666666666666666
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=18.666666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.3333333333333335
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.5
+%%%mzn-stat-end
+makespan = 1250
+ 17 104 205 300 367
+  2  96 191 252 343
+ 89 135 169 292 389
+  0  75 112 167 203
+ 16  91 165 202 436
+  6  59 107 231 382
+239 293 468 505 534
+ 66 589 686 814 902
+1023 1072 1155 1195 1243
+465 552 573 663 691
+% time elapsed: 4.24 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=7594
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=8897
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=129
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=6.518039788692818
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=2239
+%%%mzn-stat: objective=1249
+%%%mzn-stat: engineStatisticsNumDecisions=8850
+%%%mzn-stat: engineStatisticsNumConflicts=6
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=22469
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3422
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.166666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.6666666666666666
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=18.666666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.3333333333333335
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.5
+%%%mzn-stat-end
+makespan = 1249
+ 17 104 206 301 368
+  0 117 191 246 374
+ 89 152 172 292 389
+  0  95 118 164 208
+ 16  58 172 198 437
+ 12  59 109 231 367
+239 294 467 505 534
+ 46 750 842 878 961
+1020 1069 1152 1192 1242
+451 518 535 656 688
+% time elapsed: 4.30 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=7701
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=9063
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=129
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=6.802714333002317
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=2343
+%%%mzn-stat: objective=1248
+%%%mzn-stat: engineStatisticsNumDecisions=9015
+%%%mzn-stat: engineStatisticsNumConflicts=6
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=22890
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3476
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.166666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.6666666666666666
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=18.666666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.3333333333333335
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.5
+%%%mzn-stat-end
+makespan = 1248
+ 17 104 206 301 368
+  4 117 191 252 369
+ 91 152 172 292 389
+  0  61 114 161 207
+ 16  39 172 197 437
+  2  59 107 221 367
+239 294 467 505 534
+548 846 933 1080 1153
+1020 1069 1153 1193 1241
+450 518 555 659 700
+% time elapsed: 4.36 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=7803
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=9225
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=129
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=7.093116531165312
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=2447
+%%%mzn-stat: objective=1247
+%%%mzn-stat: engineStatisticsNumDecisions=9176
+%%%mzn-stat: engineStatisticsNumConflicts=6
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=23286
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3528
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.166666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.6666666666666666
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=18.666666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.3333333333333335
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.5
+%%%mzn-stat-end
+makespan = 1247
+ 22 104 206 302 368
+  3  90 191 250 309
+ 94 140 174 292 389
+  0  69 119 173 213
+ 17  40 161 207 427
+  7  59 113 231 370
+239 295 443 505 534
+ 48 646 794 1027 1105
+1020 1069 1152 1192 1240
+468 539 561 656 696
+% time elapsed: 4.43 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=7959
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=9440
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=129
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=7.325211864406779
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=2551
+%%%mzn-stat: objective=1158
+%%%mzn-stat: engineStatisticsNumDecisions=9390
+%%%mzn-stat: engineStatisticsNumConflicts=6
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=23777
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3591
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.166666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.6666666666666666
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=18.666666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.3333333333333335
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.5
+%%%mzn-stat-end
+makespan = 1158
+ 18 104 205 302 368
+  0  39 191 243 373
+ 91 137 170 292 389
+  0 100 119 171 205
+ 17  55 157 205 390
+  8  59 104 231 370
+239 294 443 505 534
+192 728 847 896 1120
+  3 191 312 886 1129
+464 531 561 658 698
+% time elapsed: 4.50 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=8080
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=9621
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=129
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=7.573329175761355
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=2654
+%%%mzn-stat: objective=1112
+%%%mzn-stat: engineStatisticsNumDecisions=9570
+%%%mzn-stat: engineStatisticsNumConflicts=6
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=24224
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3651
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.166666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=0.6666666666666666
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=18.666666666666668
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.3333333333333335
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.5
+%%%mzn-stat-end
+makespan = 1112
+ 21 104 205 300 367
+  0 104 191 252 359
+ 93 141 174 292 389
+  0  61 119 169 215
+  5  28 178 203 419
+  8  59 111 231 373
+239 296 456 505 534
+ 53 548 975 1018 1074
+125 211 311 487 587
+456 524 560 660 687
+% time elapsed: 4.57 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=8201
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=9799
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=143
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=7.789876518012042
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=2771
+%%%mzn-stat: objective=1038
+%%%mzn-stat: engineStatisticsNumDecisions=9747
+%%%mzn-stat: engineStatisticsNumConflicts=7
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=24742
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3719
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=3.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.4285714285714286
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.285714285714286
+%%%mzn-stat-end
+makespan = 1038
+ 17 104 205 300 366
+  0  35 191 241 309
+ 89 135 160 292 389
+  0  70 117 166 203
+  5  35 162 202 389
+  7  59 104 226 370
+239 292 468 505 534
+193 747 861 944 1000
+108 193 370 417 644
+466 558 575 665 697
+% time elapsed: 4.65 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=8311
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=9965
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=143
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=8.051480180632213
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=2883
+%%%mzn-stat: objective=1011
+%%%mzn-stat: engineStatisticsNumDecisions=9912
+%%%mzn-stat: engineStatisticsNumConflicts=7
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=25181
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3783
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=3.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.4285714285714286
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.285714285714286
+%%%mzn-stat-end
+makespan = 1011
+ 17 104 205 301 368
+  0 102 191 250 356
+ 97 143 165 292 389
+  0  77 112 173 207
+  5  32 182 207 413
+ 12  59 104 231 367
+239 292 449 505 534
+193 631 744 866 973
+106 207 486 639 694
+461 532 549 665 702
+% time elapsed: 4.73 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=8392
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=10104
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=143
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=8.320961995249407
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=2995
+%%%mzn-stat: objective=960
+%%%mzn-stat: engineStatisticsNumDecisions=10050
+%%%mzn-stat: engineStatisticsNumConflicts=7
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=25639
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3837
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=3.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.4285714285714286
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.285714285714286
+%%%mzn-stat-end
+makespan = 960
+ 31 104 205 300 366
+  0 112 191 243 367
+103 149 169 292 389
+  0  60 119 169 203
+  5  91 174 203 434
+ 12  59 105 231 366
+239 293 444 505 534
+642 702 833 866 922
+ 16 431 522 644 692
+449 514 554 665 694
+% time elapsed: 4.79 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=8473
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=10240
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=143
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=8.584375
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=3106
+%%%mzn-stat: objective=846
+%%%mzn-stat: engineStatisticsNumDecisions=10185
+%%%mzn-stat: engineStatisticsNumConflicts=7
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=26069
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3893
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=3.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.4285714285714286
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.285714285714286
+%%%mzn-stat-end
+makespan = 846
+ 32 104 205 301 367
+  0  30 191 249 370
+107 154 174 292 389
+  0  97 116 162 209
+  5  28 174 200 437
+  0  59 104 225 382
+239 292 447 505 534
+365 633 720 753 808
+124 199 303 389 698
+465 536 560 665 692
+% time elapsed: 4.86 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=8556
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=10379
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=143
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=8.82204451295886
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=3217
+%%%mzn-stat: objective=842
+%%%mzn-stat: engineStatisticsNumDecisions=10323
+%%%mzn-stat: engineStatisticsNumConflicts=7
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=26521
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=3948
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=3.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.4285714285714286
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.285714285714286
+%%%mzn-stat-end
+makespan = 842
+ 19 104 205 302 368
+  0  28 191 247 373
+ 91 143 171 292 389
+  0  78 118 167 208
+  5  91 182 207 398
+  0  59 113 231 379
+239 297 467 505 534
+579 612 700 745 804
+ 36 214 309 439 693
+462 527 550 665 702
+% time elapsed: 4.93 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=8646
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=10522
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=143
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=9.047044288158144
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=3326
+%%%mzn-stat: objective=822
+%%%mzn-stat: engineStatisticsNumDecisions=10465
+%%%mzn-stat: engineStatisticsNumConflicts=7
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=26962
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4002
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=16.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=3.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.4285714285714286
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.857142857142858
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=2.4285714285714284
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.285714285714286
+%%%mzn-stat-end
+makespan = 822
+ 21 104 205 300 368
+  0 111 191 251 363
+ 93 146 171 292 389
+  0  92 115 168 214
+  5  33 166 205 392
+  7  59 107 231 371
+239 295 450 505 534
+164 551 639 729 784
+122 428 511 646 694
+454 520 537 665 702
+% time elapsed: 4.99 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=8748
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=10682
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=156
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=9.26680396929414
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=3448
+%%%mzn-stat: objective=820
+%%%mzn-stat: engineStatisticsNumDecisions=10624
+%%%mzn-stat: engineStatisticsNumConflicts=8
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=27394
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4062
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.375
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=3
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.125
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.125
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.125
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.125
+%%%mzn-stat-end
+makespan = 820
+ 17 104 205 300 366
+  0  45 191 252 320
+ 89 148 169 292 389
+  0  81 112 164 204
+  5  30 168 198 437
+ 11  59 104 224 371
+239 293 468 505 534
+193 589 687 727 782
+106 202 531 644 692
+454 519 554 665 692
+% time elapsed: 5.06 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=8850
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=10842
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=156
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=9.515679763881202
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=3561
+%%%mzn-stat: objective=808
+%%%mzn-stat: engineStatisticsNumDecisions=10783
+%%%mzn-stat: engineStatisticsNumConflicts=8
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=27808
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4113
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.375
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=3
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.125
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.125
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.125
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.125
+%%%mzn-stat-end
+makespan = 808
+ 17 104 205 300 366
+  0  39 191 250 337
+ 89 135 169 292 389
+  0  85 112 158 204
+  5  91 167 192 428
+  3  59 104 216 366
+239 292 457 505 534
+165 562 652 715 770
+ 41 204 416 505 692
+461 536 553 665 692
+% time elapsed: 5.13 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=8937
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=10989
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=156
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=9.77077077077077
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=3674
+%%%mzn-stat: objective=807
+%%%mzn-stat: engineStatisticsNumDecisions=10929
+%%%mzn-stat: engineStatisticsNumConflicts=8
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=28325
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4171
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.375
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=3
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.125
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.125
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.125
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.125
+%%%mzn-stat-end
+makespan = 807
+ 17 104 205 301 367
+  0 103 191 247 303
+ 99 145 165 292 389
+  0  65 118 167 210
+  5  55 168 201 390
+  5  59 109 225 379
+239 296 459 505 534
+193 573 676 714 769
+  0 194 397 635 692
+462 528 545 663 691
+% time elapsed: 5.19 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9026
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=11138
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=156
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=10.025228945950799
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=3787
+%%%mzn-stat: objective=806
+%%%mzn-stat: engineStatisticsNumDecisions=11077
+%%%mzn-stat: engineStatisticsNumConflicts=8
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=28785
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4223
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.375
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=3
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.125
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.125
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.125
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.125
+%%%mzn-stat-end
+makespan = 806
+ 17 104 205 300 366
+  0  53 191 247 367
+ 89 138 158 292 389
+  0  93 112 159 210
+  5  28 180 205 435
+ 11  59 104 231 367
+239 292 449 505 534
+189 546 634 711 768
+101 446 529 644 692
+460 533 550 656 685
+% time elapsed: 5.26 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9116
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=11289
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=173
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=10.2713260696253
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=3917
+%%%mzn-stat: objective=805
+%%%mzn-stat: engineStatisticsNumDecisions=11227
+%%%mzn-stat: engineStatisticsNumConflicts=9
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=29284
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4281
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.77777777777778
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.6666666666666665
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.111111111111111
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.11111111111111
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.111111111111111
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.333333333333334
+%%%mzn-stat-end
+makespan = 805
+ 19 104 205 301 367
+  0  56 191 250 332
+ 91 137 172 292 389
+  0  91 119 170 213
+  5  78 167 205 389
+ 12  59 112 231 382
+239 292 468 505 534
+182 592 679 712 767
+ 18 201 386 644 692
+467 535 553 656 689
+% time elapsed: 5.32 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9210
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=11443
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=173
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=10.529406624137026
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=4040
+%%%mzn-stat: objective=801
+%%%mzn-stat: engineStatisticsNumDecisions=11380
+%%%mzn-stat: engineStatisticsNumConflicts=9
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=29753
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4336
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.77777777777778
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.6666666666666665
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.111111111111111
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.11111111111111
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.111111111111111
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.333333333333334
+%%%mzn-stat-end
+makespan = 801
+ 17 104 205 301 367
+  0 102 191 244 374
+ 90 137 174 292 389
+  0  59 119 166 207
+  5  79 175 202 434
+ 11  59 114 231 382
+239 293 443 505 534
+186 570 670 706 763
+ 27 443 603 644 692
+469 535 553 656 683
+% time elapsed: 5.39 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9294
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=11588
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=173
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=10.810062133241285
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=4162
+%%%mzn-stat: objective=800
+%%%mzn-stat: engineStatisticsNumDecisions=11524
+%%%mzn-stat: engineStatisticsNumConflicts=9
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=30166
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4386
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.77777777777778
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.6666666666666665
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.111111111111111
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.11111111111111
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.111111111111111
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.333333333333334
+%%%mzn-stat-end
+makespan = 800
+ 28 104 205 301 368
+  0 101 191 252 318
+102 148 171 292 389
+  0  82 119 165 207
+  5  90 178 204 429
+  6  59 104 229 382
+239 294 447 505 534
+180 587 674 707 762
+  3 438 602 643 692
+465 532 549 656 683
+% time elapsed: 5.45 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9380
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=11735
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=11.055730720068173
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=4301
+%%%mzn-stat: objective=799
+%%%mzn-stat: engineStatisticsNumDecisions=11670
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=30633
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4441
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 799
+ 19 104 205 301 367
+  0  56 191 252 347
+ 91 137 170 292 389
+  0  93 115 161 210
+  5  62 157 195 437
+  0  59 109 219 381
+239 295 467 505 534
+189 560 663 706 761
+ 13 202 604 644 692
+468 536 554 656 683
+% time elapsed: 5.52 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9448
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=11865
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=11.373367045933417
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=4437
+%%%mzn-stat: objective=789
+%%%mzn-stat: engineStatisticsNumDecisions=11799
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=31101
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4492
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 789
+ 20 104 205 301 367
+  0  49 191 244 373
+ 96 143 170 292 389
+  0  93 113 159 207
+  5  90 163 193 389
+  2  59 108 217 381
+239 294 445 505 534
+159 550 648 693 751
+  6 439 522 641 692
+466 532 549 639 670
+% time elapsed: 5.58 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9521
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=12009
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=11.727704221833624
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=4573
+%%%mzn-stat: objective=787
+%%%mzn-stat: engineStatisticsNumDecisions=11942
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=31500
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4541
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 787
+ 18 104 205 301 368
+  0  51 191 252 309
+ 90 136 171 292 389
+  0  90 119 168 215
+  5  49 157 202 400
+ 12  59 114 231 381
+239 297 443 505 534
+193 550 661 694 749
+  0 182 387 431 692
+469 536 554 644 671
+% time elapsed: 5.64 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9589
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=12137
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=12.025459339210679
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=4709
+%%%mzn-stat: objective=785
+%%%mzn-stat: engineStatisticsNumDecisions=12069
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=31961
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4591
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 785
+ 18 104 205 301 368
+  0  39 191 252 309
+ 90 143 163 292 389
+  0  96 117 168 215
+  5  90 163 202 405
+  0  59 106 231 381
+239 296 445 505 534
+187 572 659 692 747
+ 41 445 602 644 692
+466 532 550 640 668
+% time elapsed: 5.70 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9654
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=12272
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=12.365873533246415
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=4845
+%%%mzn-stat: objective=782
+%%%mzn-stat: engineStatisticsNumDecisions=12203
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=32332
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4666
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 782
+ 17 104 205 301 367
+  0  28 191 244 374
+ 93 143 173 292 389
+  0  66 112 158 207
+  5  67 167 192 410
+  0  59 106 216 382
+239 296 468 505 534
+161 569 656 689 744
+ 18 207 428 482 692
+465 532 549 639 666
+% time elapsed: 5.79 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9736
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=12414
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=12.64362816175286
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=4981
+%%%mzn-stat: objective=780
+%%%mzn-stat: engineStatisticsNumDecisions=12344
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=32799
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4723
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 780
+ 19 104 205 301 368
+  0  38 191 250 295
+102 148 174 292 389
+  0  94 113 159 211
+  5  49 168 193 403
+ 10  59 108 217 638
+239 297 468 505 534
+177 370 600 633 742
+  0 214 583 642 692
+468 535 552 647 690
+% time elapsed: 5.86 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9834
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=12584
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=12.949856961220597
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=5117
+%%%mzn-stat: objective=747
+%%%mzn-stat: engineStatisticsNumDecisions=12513
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=33275
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4778
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 747
+ 17 104 205 301 367
+  0  38 191 248 323
+ 99 147 174 292 389
+  0  73 119 167 207
+  5  67 167 201 413
+  9  59 108 225 573
+239 296 443 505 534
+165 371 607 640 709
+ 15 451 599 644 692
+468 534 551 641 695
+% time elapsed: 5.92 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=9919
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=12727
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=13.190304077944527
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=5253
+%%%mzn-stat: objective=712
+%%%mzn-stat: engineStatisticsNumDecisions=12655
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=33753
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4834
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 712
+ 17 104 205 301 368
+  0  41 191 249 362
+ 89 135 174 292 389
+  0  90 117 164 212
+  5  91 167 207 435
+  7  59 112 231 547
+239 292 456 505 534
+167 382 554 592 647
+  0 192 416 463 692
+469 537 554 654 689
+% time elapsed: 5.99 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10008
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=12883
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=13.462858029961966
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=5388
+%%%mzn-stat: objective=705
+%%%mzn-stat: engineStatisticsNumDecisions=12810
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=34152
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4884
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 705
+ 17 104 205 301 367
+  0  42 191 251 372
+ 89 145 165 292 389
+  0  93 112 158 212
+  5  83 168 199 415
+ 12  59 105 223 584
+239 295 448 505 534
+177 367 454 588 663
+ 33 193 332 499 692
+466 532 549 642 682
+% time elapsed: 6.05 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10097
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=13026
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=13.64747428220482
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=5517
+%%%mzn-stat: objective=699
+%%%mzn-stat: engineStatisticsNumDecisions=12952
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=34627
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4942
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 699
+ 25 104 205 301 367
+  0  46 191 252 313
+ 97 143 163 292 389
+  0  94 119 170 207
+  5  49 163 206 389
+  4  59 114 230 581
+239 295 460 505 534
+184 367 502 557 654
+  0 206 417 508 692
+468 535 556 646 673
+% time elapsed: 6.12 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10181
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=13176
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=13.876214329083181
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=5644
+%%%mzn-stat: objective=698
+%%%mzn-stat: engineStatisticsNumDecisions=13101
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=35044
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=4992
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 698
+ 17 104 205 301 367
+  0  58 191 249 294
+ 94 143 163 292 389
+  0  93 112 158 208
+  5  89 163 192 437
+  8  59 107 216 570
+239 292 443 505 534
+160 378 479 588 649
+ 27 208 348 389 555
+469 534 553 643 675
+% time elapsed: 6.18 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10283
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=13331
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=14.034055959792964
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=5770
+%%%mzn-stat: objective=697
+%%%mzn-stat: engineStatisticsNumDecisions=13255
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=35523
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5045
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 697
+ 17 104 205 301 367
+  0  32 191 245 350
+ 94 145 165 292 389
+  0  74 116 169 207
+  5  53 167 207 399
+  3  59 105 231 608
+239 296 445 505 534
+169 382 500 583 659
+  2 213 404 491 670
+469 534 551 643 674
+% time elapsed: 6.24 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10388
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=13500
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=14.230888888888888
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=5896
+%%%mzn-stat: objective=693
+%%%mzn-stat: engineStatisticsNumDecisions=13423
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=35921
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5096
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 693
+ 30 104 205 301 367
+  0  30 191 252 340
+102 148 174 292 389
+  0  72 113 166 213
+  5  70 168 203 421
+  2  59 104 228 607
+239 296 457 505 534
+162 371 491 590 650
+  9 211 406 500 686
+466 532 549 639 666
+% time elapsed: 6.31 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10480
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=13643
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=14.385032617459503
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=6022
+%%%mzn-stat: objective=692
+%%%mzn-stat: engineStatisticsNumDecisions=13565
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=36396
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5147
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 692
+ 17 104 205 301 367
+  0  29 191 252 329
+ 95 141 161 292 389
+  0  93 114 170 207
+  5  88 167 207 412
+  1  59 105 231 607
+239 292 456 505 534
+160 367 487 592 654
+  0 192 383 471 546
+467 532 549 639 666
+% time elapsed: 6.37 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10542
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=13768
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=14.604299825682743
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=6147
+%%%mzn-stat: objective=689
+%%%mzn-stat: engineStatisticsNumDecisions=13689
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=36828
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5191
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 689
+ 24 104 205 301 367
+  0  28 191 252 354
+ 96 142 167 292 389
+  0  63 112 165 215
+  5  83 162 199 437
+  0  59 104 231 546
+239 292 456 505 534
+174 376 559 596 651
+ 34 189 309 389 554
+464 532 549 639 666
+% time elapsed: 6.42 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10633
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=13911
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=14.747681690748328
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=6271
+%%%mzn-stat: objective=686
+%%%mzn-stat: engineStatisticsNumDecisions=13831
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=37296
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5242
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 686
+ 17 104 205 301 367
+  0  36 191 252 369
+ 96 142 173 292 389
+  0  72 119 165 215
+  5  78 166 199 431
+  2  59 114 223 586
+239 296 468 505 534
+173 367 458 554 636
+  8 202 423 463 590
+464 529 546 636 663
+% time elapsed: 6.48 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10724
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=14064
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=190
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=14.91830204778157
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=6393
+%%%mzn-stat: objective=685
+%%%mzn-stat: engineStatisticsNumDecisions=13983
+%%%mzn-stat: engineStatisticsNumConflicts=10
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=37704
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5291
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=17.8
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2.4
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=1.9
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=17.1
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.5
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=12.4
+%%%mzn-stat-end
+makespan = 685
+ 17 104 205 301 368
+  0  40 191 252 341
+ 89 144 166 292 389
+  0  76 119 165 207
+  5  91 165 199 389
+  0  59 112 223 600
+239 297 447 505 534
+182 367 538 578 633
+  1 212 301 429 678
+454 519 537 634 661
+% time elapsed: 6.54 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10804
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=14197
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=214
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=15.0664224836233
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=6538
+%%%mzn-stat: objective=684
+%%%mzn-stat: engineStatisticsNumDecisions=14115
+%%%mzn-stat: engineStatisticsNumConflicts=12
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=38188
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5345
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.25
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.6666666666666665
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=16.25
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1666666666666665
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.916666666666666
+%%%mzn-stat-end
+makespan = 684
+ 24 104 205 301 368
+  0  57 191 252 295
+ 96 142 163 292 389
+  0  92 113 159 214
+  5  90 163 193 399
+  1  59 108 217 570
+239 294 448 505 534
+162 367 486 567 626
+ 40 188 349 461 534
+454 519 536 632 661
+% time elapsed: 6.61 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10876
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=14330
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=214
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=15.30258199581298
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=6675
+%%%mzn-stat: objective=677
+%%%mzn-stat: engineStatisticsNumDecisions=14247
+%%%mzn-stat: engineStatisticsNumConflicts=12
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=38664
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5391
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.25
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.6666666666666665
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=16.25
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1666666666666665
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.916666666666666
+%%%mzn-stat-end
+makespan = 677
+ 21 104 205 301 368
+  0  45 191 252 304
+ 96 142 174 292 389
+  0  80 116 168 215
+  5  90 163 202 389
+  7  59 111 226 546
+239 294 461 505 534
+162 367 486 561 630
+  1 188 358 487 595
+454 519 536 626 654
+% time elapsed: 6.66 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=10954
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=14469
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=214
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=15.498168498168498
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=6812
+%%%mzn-stat: objective=676
+%%%mzn-stat: engineStatisticsNumDecisions=14385
+%%%mzn-stat: engineStatisticsNumConflicts=12
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=39055
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5442
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.25
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=2
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.6666666666666665
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=16.25
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1666666666666665
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.916666666666666
+%%%mzn-stat-end
+makespan = 676
+ 24 104 205 301 368
+  0  37 191 249 336
+ 96 142 172 292 389
+  0  79 112 158 207
+  5  80 163 203 437
+  3  59 107 231 593
+239 294 444 505 534
+159 367 486 555 629
+  4 188 391 480 667
+454 519 536 626 653
+% time elapsed: 6.73 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11044
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=14616
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=15.68876573617953
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=6960
+%%%mzn-stat: objective=675
+%%%mzn-stat: engineStatisticsNumDecisions=14531
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=39544
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5495
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 675
+ 18 104 205 301 368
+  0  33 191 485 524
+ 91 142 173 292 389
+  0  68 112 159 367
+  5  90 163 193 437
+  1  59 104 217 581
+239 294 466 505 534
+182 204 486 580 635
+ 18 188 295 468 555
+404 469 524 618 652
+% time elapsed: 6.79 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11103
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=14741
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=15.957329896207856
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=7107
+%%%mzn-stat: objective=672
+%%%mzn-stat: engineStatisticsNumDecisions=14655
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=39980
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5543
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 672
+ 23 104 205 301 368
+  0  30 191 486 525
+ 95 142 167 292 389
+  0  77 119 165 367
+  5  90 163 201 437
+  1  59 104 225 546
+239 294 468 505 534
+179 205 486 579 634
+ 41 188 428 479 665
+404 469 528 621 648
+% time elapsed: 6.85 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11175
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=14868
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=16.183145009416197
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=7254
+%%%mzn-stat: objective=671
+%%%mzn-stat: engineStatisticsNumDecisions=14781
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=40401
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5590
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 671
+ 17 104 205 301 368
+  0  53 191 484 523
+ 93 142 174 292 389
+  0  96 115 166 367
+  5  86 163 200 437
+  5  59 110 229 552
+239 294 468 505 534
+161 214 486 578 633
+  0 188 342 466 546
+404 469 514 604 648
+% time elapsed: 6.91 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11255
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=15008
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=16.40305170575693
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=7401
+%%%mzn-stat: objective=668
+%%%mzn-stat: engineStatisticsNumDecisions=14920
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=40855
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5641
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 668
+ 20 104 205 301 368
+  0  30 191 469 514
+ 96 142 162 292 389
+  0  68 114 161 367
+  5  78 163 195 437
+  0  59 106 226 564
+239 294 458 505 534
+171 186 486 574 630
+ 26 188 365 478 594
+404 469 527 617 644
+% time elapsed: 6.97 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11319
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=15128
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=16.632337387625594
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=7545
+%%%mzn-stat: objective=665
+%%%mzn-stat: engineStatisticsNumDecisions=15039
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=41324
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5688
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 665
+ 24 104 205 301 368
+  0  34 191 476 515
+ 96 142 168 292 389
+  0  75 119 166 367
+  5  75 163 207 437
+  6  59 105 231 546
+239 294 458 505 534
+165 214 486 569 627
+  0 188 343 389 651
+404 469 524 614 641
+% time elapsed: 7.03 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11377
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=15250
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=16.87960655737705
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=7689
+%%%mzn-stat: objective=655
+%%%mzn-stat: engineStatisticsNumDecisions=15160
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=41754
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5733
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 655
+ 23 104 205 301 368
+  0  58 191 469 508
+ 96 142 162 292 389
+  0  93 112 158 367
+  5  89 163 192 437
+  7  59 104 218 562
+239 294 443 505 534
+160 183 486 562 617
+ 40 188 348 389 628
+404 469 498 593 629
+% time elapsed: 7.08 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11440
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=15366
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=17.086945203696473
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=7833
+%%%mzn-stat: objective=651
+%%%mzn-stat: engineStatisticsNumDecisions=15275
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=42189
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5779
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 651
+ 24 104 205 301 368
+  0  52 191 492 574
+ 96 142 162 292 389
+  0  96 115 171 367
+  5  52 163 206 437
+  5  59 106 230 559
+239 294 468 505 534
+177 205 486 519 610
+  3 188 312 389 573
+404 469 497 587 628
+% time elapsed: 7.14 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11509
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=15497
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=17.304187907336903
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=7977
+%%%mzn-stat: objective=650
+%%%mzn-stat: engineStatisticsNumDecisions=15405
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=42667
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5827
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 650
+ 18 104 205 301 368
+  0  57 191 432 480
+ 92 142 162 292 389
+  0  92 115 172 490
+  5  78 163 206 437
+  3  59 104 231 547
+239 294 443 505 534
+172 184 486 534 603
+ 27 188 310 389 593
+367 467 495 600 627
+% time elapsed: 7.20 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11580
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=15619
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=17.471797170113323
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=8121
+%%%mzn-stat: objective=648
+%%%mzn-stat: engineStatisticsNumDecisions=15526
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=43097
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5872
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 648
+ 24 104 205 301 368
+  0  58 191 439 483
+ 96 142 162 292 389
+  0  95 114 160 484
+  5  49 163 197 437
+  0  59 109 229 565
+239 294 446 505 534
+186 213 486 537 592
+  0 188 307 389 538
+367 440 486 576 621
+% time elapsed: 7.26 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11645
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=15748
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=17.69532639065278
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=8265
+%%%mzn-stat: objective=647
+%%%mzn-stat: engineStatisticsNumDecisions=15654
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=43548
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5919
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 647
+ 20 104 205 301 368
+  0  53 191 458 499
+ 94 142 162 292 389
+  0  88 112 158 497
+  5  76 163 196 437
+  3  59 106 221 553
+239 294 446 505 534
+171 183 486 553 609
+ 24 188 305 389 624
+393 465 488 596 623
+% time elapsed: 7.31 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11727
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=15882
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=17.85870797128825
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=8409
+%%%mzn-stat: objective=646
+%%%mzn-stat: engineStatisticsNumDecisions=15787
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=43968
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=5965
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 646
+ 21 104 205 301 368
+  0  42 191 436 492
+ 96 142 170 292 389
+  0  83 114 160 485
+  5  71 163 195 437
+  3  59 109 219 552
+239 294 454 505 534
+162 192 486 546 608
+ 21 188 330 389 639
+371 449 495 585 613
+% time elapsed: 7.37 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11801
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=16016
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=18.043144355644355
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=8552
+%%%mzn-stat: objective=645
+%%%mzn-stat: engineStatisticsNumDecisions=15920
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=44458
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6015
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 645
+ 21 104 205 301 368
+  0  46 191 439 485
+ 93 142 163 292 389
+  0  83 112 165 479
+  5  86 163 199 437
+  7  59 104 228 547
+239 294 448 505 534
+159 184 486 544 599
+ 37 188 306 389 580
+372 439 495 595 622
+% time elapsed: 7.43 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11875
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=16142
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=18.20846239623343
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=8695
+%%%mzn-stat: objective=644
+%%%mzn-stat: engineStatisticsNumDecisions=16045
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=44877
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6057
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 644
+ 20 104 205 301 368
+  0  49 191 432 481
+ 92 142 173 292 389
+  0  90 117 166 471
+  5  77 163 200 437
+  7  59 106 224 561
+239 294 443 505 534
+166 205 486 540 604
+ 23 188 346 389 556
+367 469 491 586 613
+% time elapsed: 7.48 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=11946
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=16274
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=18.397628118471182
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=8838
+%%%mzn-stat: objective=643
+%%%mzn-stat: engineStatisticsNumDecisions=16176
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=45336
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6106
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 643
+ 17 104 205 301 368
+  0  59 191 457 496
+ 89 142 173 292 389
+  0  95 114 160 496
+  5  65 163 200 437
+  0  59 106 224 555
+239 294 458 505 534
+162 200 486 550 605
+ 13 188 348 389 614
+391 465 497 587 614
+% time elapsed: 7.54 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12024
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=16404
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=18.5508412582297
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=8981
+%%%mzn-stat: objective=642
+%%%mzn-stat: engineStatisticsNumDecisions=16305
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=45741
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6151
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 642
+ 17 104 205 301 368
+  0  33 191 450 495
+ 96 142 168 292 389
+  0  69 112 162 492
+  5  61 163 196 437
+  2  59 107 228 555
+239 294 443 505 534
+160 205 486 549 604
+ 11 188 306 389 541
+382 460 491 592 619
+% time elapsed: 7.60 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12095
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=16538
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=18.74464868787036
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=9124
+%%%mzn-stat: objective=641
+%%%mzn-stat: engineStatisticsNumDecisions=16438
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=46165
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6197
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 641
+ 17 104 205 301 368
+  0  34 191 434 480
+ 89 142 162 292 389
+  0  91 112 170 487
+  5  71 163 204 437
+  1  59 104 228 547
+239 294 443 505 534
+171 183 486 548 603
+ 11 188 313 389 630
+367 469 493 588 618
+% time elapsed: 7.66 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12157
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=16652
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=18.911422051405236
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=9267
+%%%mzn-stat: objective=640
+%%%mzn-stat: engineStatisticsNumDecisions=16551
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=46564
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6239
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 640
+ 19 104 205 301 368
+  0  30 191 434 480
+ 92 142 166 292 389
+  0  66 112 158 490
+  5  54 163 192 437
+  1  59 107 229 551
+239 294 443 505 534
+179 212 486 534 590
+  0 188 343 389 564
+368 469 500 590 617
+% time elapsed: 7.71 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12232
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=16789
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=19.08910596223718
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=9410
+%%%mzn-stat: objective=632
+%%%mzn-stat: engineStatisticsNumDecisions=16687
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=47034
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6290
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 632
+ 17 104 205 301 368
+  0  40 191 432 480
+ 93 142 174 292 389
+  0  91 112 160 472
+  5  77 163 203 437
+  0  59 107 229 549
+239 294 443 505 534
+166 196 486 534 589
+  2 188 315 389 556
+367 447 488 578 607
+% time elapsed: 7.78 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12294
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=16904
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=19.256743965925224
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=9553
+%%%mzn-stat: objective=631
+%%%mzn-stat: engineStatisticsNumDecisions=16801
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=47454
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6331
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 631
+ 20 104 205 301 368
+  0  44 191 432 484
+ 92 142 174 292 389
+  0  79 119 169 497
+  5  59 163 203 437
+  3  59 104 231 548
+239 294 443 505 534
+172 203 486 538 593
+ 10 188 309 389 621
+367 433 489 579 607
+% time elapsed: 7.83 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12358
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=17030
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=19.435995302407516
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=9695
+%%%mzn-stat: objective=630
+%%%mzn-stat: engineStatisticsNumDecisions=16926
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=47867
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6378
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 630
+ 18 104 205 301 368
+  0  53 191 444 483
+ 96 142 166 292 389
+  0  89 117 163 487
+  5  89 163 207 437
+  7  59 112 231 547
+239 294 446 505 534
+180 206 486 537 592
+ 40 188 342 389 623
+377 466 486 576 603
+% time elapsed: 7.89 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12419
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=17145
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=19.60618256051327
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=9837
+%%%mzn-stat: objective=629
+%%%mzn-stat: engineStatisticsNumDecisions=17040
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=48273
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6421
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 629
+ 19 104 205 301 368
+  0  30 191 432 481
+ 93 142 162 292 389
+  0  65 112 158 471
+  5  67 163 193 437
+  2  59 104 219 546
+239 294 444 505 534
+168 187 486 535 591
+  0 188 298 389 562
+367 469 486 576 603
+% time elapsed: 7.94 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12483
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=17267
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=19.77129785139283
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=9979
+%%%mzn-stat: objective=628
+%%%mzn-stat: engineStatisticsNumDecisions=17161
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=48747
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6467
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 628
+ 17 104 205 301 368
+  0  36 191 367 414
+ 95 142 187 292 389
+  0  84 112 161 491
+  5  49 163 195 437
+  6  59 104 219 407
+239 294 468 505 534
+175 213 486 524 588
+  0 188 297 389 558
+122 435 486 577 605
+% time elapsed: 8.00 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12540
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=17377
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=19.924440352189677
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=10121
+%%%mzn-stat: objective=626
+%%%mzn-stat: engineStatisticsNumDecisions=17270
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=49145
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6506
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 626
+ 17 104 205 301 368
+  0  36 191 370 409
+ 89 142 191 292 389
+  0  71 112 158 549
+  5  53 163 192 437
+  3  59 104 216 430
+239 294 463 505 534
+176 212 486 524 587
+  0 188 346 389 613
+126 458 486 576 603
+% time elapsed: 8.05 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12604
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=17498
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=20.07515144587953
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=10263
+%%%mzn-stat: objective=622
+%%%mzn-stat: engineStatisticsNumDecisions=17390
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=49611
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6552
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 622
+ 17 104 205 301 368
+  0  35 191 367 406
+ 89 142 187 292 389
+  0  94 113 159 559
+  5  49 163 193 437
+  7  59 108 217 443
+239 294 464 505 534
+167 208 486 519 584
+  0 188 322 389 605
+122 435 471 561 588
+% time elapsed: 8.11 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12669
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=17616
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=20.217415985467756
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=10404
+%%%mzn-stat: objective=619
+%%%mzn-stat: engineStatisticsNumDecisions=17507
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=50038
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6595
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 619
+ 17 104 205 301 368
+  0  33 191 375 414
+ 94 142 192 292 389
+  0  93 112 163 555
+  5  51 163 197 437
+  4  59 105 221 440
+239 294 468 505 534
+165 213 486 519 574
+  1 188 345 389 612
+127 449 474 564 596
+% time elapsed: 8.16 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12726
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=17728
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=20.36648240072202
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=10545
+%%%mzn-stat: objective=618
+%%%mzn-stat: engineStatisticsNumDecisions=17618
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=50445
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6636
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 618
+ 19 104 205 301 368
+  0  38 191 375 414
+ 94 142 187 292 389
+  0  73 119 165 574
+  5  49 163 205 437
+  7  59 105 231 432
+239 294 468 505 534
+168 214 486 519 574
+  0 188 319 389 611
+122 446 466 561 590
+% time elapsed: 8.21 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12781
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=17838
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=225
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=20.52730126695818
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=10686
+%%%mzn-stat: objective=614
+%%%mzn-stat: engineStatisticsNumDecisions=17727
+%%%mzn-stat: engineStatisticsNumConflicts=13
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=50879
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6679
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.23076923076923
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.8461538461538463
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=2.923076923076923
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.846153846153847
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.1538461538461537
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.461538461538462
+%%%mzn-stat-end
+makespan = 614
+ 24 104 205 301 368
+  0  30 191 372 411
+ 96 142 193 292 389
+  0  65 117 164 548
+  5  55 163 200 437
+  0  59 104 231 418
+239 294 468 505 534
+168 214 486 521 576
+  5 188 318 389 546
+128 434 472 564 591
+% time elapsed: 8.27 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12844
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=17958
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=238
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=20.680142554850207
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=10840
+%%%mzn-stat: objective=613
+%%%mzn-stat: engineStatisticsNumDecisions=17846
+%%%mzn-stat: engineStatisticsNumConflicts=14
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=51319
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6723
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.285714285714285
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.7142857142857142
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.0714285714285716
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.642857142857142
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.0714285714285716
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.357142857142858
+%%%mzn-stat-end
+makespan = 613
+ 18 104 205 301 368
+  0  33 191 371 414
+ 91 142 193 292 389
+  0  68 112 162 552
+  5  55 163 201 437
+  1  59 106 225 433
+239 294 468 505 534
+166 214 486 520 575
+  6 188 303 389 555
+128 434 465 563 590
+% time elapsed: 8.32 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12891
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=18059
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=238
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=20.847665983720027
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=10988
+%%%mzn-stat: objective=612
+%%%mzn-stat: engineStatisticsNumDecisions=17946
+%%%mzn-stat: engineStatisticsNumConflicts=14
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=51751
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6764
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.285714285714285
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.7142857142857142
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.0714285714285716
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.642857142857142
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.0714285714285716
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.357142857142858
+%%%mzn-stat-end
+makespan = 612
+ 22 104 205 301 368
+  0  56 191 372 411
+ 94 142 187 292 389
+  0  92 112 160 549
+  5  49 163 194 437
+  6  59 107 218 430
+239 294 465 505 534
+189 208 486 519 574
+  0 188 321 389 548
+122 431 472 562 589
+% time elapsed: 8.37 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=12970
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=18183
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=238
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=20.942528735632184
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=11136
+%%%mzn-stat: objective=611
+%%%mzn-stat: engineStatisticsNumDecisions=18069
+%%%mzn-stat: engineStatisticsNumConflicts=14
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=52218
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6808
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.285714285714285
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.7142857142857142
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.0714285714285716
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.642857142857142
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.0714285714285716
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.357142857142858
+%%%mzn-stat-end
+makespan = 611
+ 17 104 205 301 368
+  0  37 191 367 406
+ 90 142 193 292 389
+  0  91 112 169 553
+  5  51 163 204 437
+  7  59 107 230 411
+239 294 467 505 534
+170 214 485 518 573
+  0 188 329 389 551
+128 437 471 561 588
+% time elapsed: 8.43 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=13021
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=18291
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=238
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=21.12066043409327
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=11283
+%%%mzn-stat: objective=605
+%%%mzn-stat: engineStatisticsNumDecisions=18176
+%%%mzn-stat: engineStatisticsNumConflicts=14
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=52717
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6853
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.285714285714285
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.7142857142857142
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.0714285714285716
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.642857142857142
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.0714285714285716
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.357142857142858
+%%%mzn-stat-end
+makespan = 605
+ 21 104 205 301 368
+  0  54 191 374 413
+ 93 142 193 292 389
+  0  93 112 158 556
+  5  51 163 192 437
+  0  59 104 216 449
+239 294 467 505 534
+189 214 465 504 559
+  2 188 320 389 548
+124 436 465 555 582
+% time elapsed: 8.49 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=13083
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=18398
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=250
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=21.235242961191435
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=11442
+%%%mzn-stat: objective=604
+%%%mzn-stat: engineStatisticsNumDecisions=18282
+%%%mzn-stat: engineStatisticsNumConflicts=15
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=53210
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6900
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.333333333333332
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.6666666666666667
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.2
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.4
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.2666666666666666
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.266666666666667
+%%%mzn-stat-end
+makespan = 604
+ 24 104 205 301 368
+  0  45 191 375 414
+ 96 142 193 292 389
+  0  87 112 169 546
+  5  55 163 203 538
+  0  59 104 228 418
+239 294 468 505 534
+159 214 474 508 566
+  6 188 313 398 534
+128 431 448 544 580
+% time elapsed: 8.55 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=13135
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=18501
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=250
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=21.400302686341277
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=11591
+%%%mzn-stat: objective=603
+%%%mzn-stat: engineStatisticsNumDecisions=18384
+%%%mzn-stat: engineStatisticsNumConflicts=15
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=53640
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6944
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.333333333333332
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.6666666666666667
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.2
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.4
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.2666666666666666
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.266666666666667
+%%%mzn-stat-end
+makespan = 603
+ 17 104 205 301 368
+  0  48 191 368 407
+ 91 142 190 292 389
+  0  93 112 158 566
+  5  52 163 192 535
+  2  59 104 216 425
+239 294 468 505 534
+165 211 472 505 563
+  3 188 299 487 544
+125 271 397 551 578
+% time elapsed: 8.60 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=13203
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=18631
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=250
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=21.554559604959476
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=11740
+%%%mzn-stat: objective=602
+%%%mzn-stat: engineStatisticsNumDecisions=18513
+%%%mzn-stat: engineStatisticsNumConflicts=15
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=54195
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=6994
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.333333333333332
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.6666666666666667
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.2
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.4
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.2666666666666666
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.266666666666667
+%%%mzn-stat-end
+makespan = 602
+ 17 104 205 301 368
+  0  31 191 374 414
+ 96 142 193 292 389
+  0  66 112 164 497
+  5  50 163 207 533
+  1  59 104 231 414
+239 294 468 505 534
+161 214 445 506 561
+  1 188 323 482 534
+127 277 390 546 579
+% time elapsed: 8.66 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=13261
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=18743
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=250
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=21.722189617457182
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=11889
+%%%mzn-stat: objective=601
+%%%mzn-stat: engineStatisticsNumDecisions=18624
+%%%mzn-stat: engineStatisticsNumConflicts=15
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=54646
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=7041
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.333333333333332
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.6666666666666667
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.2
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.4
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.2666666666666666
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.266666666666667
+%%%mzn-stat-end
+makespan = 601
+ 18 104 205 301 368
+  0  36 191 367 406
+ 92 142 187 292 389
+  0  80 112 158 497
+  5  49 163 195 535
+  2  59 104 219 409
+239 294 460 505 534
+160 208 452 507 563
+  0 188 311 389 540
+122 428 445 551 578
+% time elapsed: 8.72 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=13323
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=18865
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=250
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=21.874900609594487
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=12038
+%%%mzn-stat: objective=600
+%%%mzn-stat: engineStatisticsNumDecisions=18745
+%%%mzn-stat: engineStatisticsNumConflicts=15
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=55172
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=7092
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.333333333333332
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.6666666666666667
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.2
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.4
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=3.2666666666666666
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11.266666666666667
+%%%mzn-stat-end
+makespan = 600
+ 17 104 205 301 368
+  0  30 191 368 407
+ 89 142 193 292 389
+  0  65 112 163 497
+  5  55 163 200 529
+  0  59 104 228 408
+239 294 461 505 534
+173 214 434 498 557
+  4 188 366 481 535
+128 276 391 543 577
+% time elapsed: 8.79 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=13401
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=19001
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=280
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=22
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=12223
+%%%mzn-stat: objective=599
+%%%mzn-stat: engineStatisticsNumDecisions=18880
+%%%mzn-stat: engineStatisticsNumConflicts=17
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=55644
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=7143
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.529411764705884
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.4705882352941178
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.235294117647059
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.352941176470589
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=4
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11
+%%%mzn-stat-end
+makespan = 599
+ 17 104 205 301 368
+  0  52 191 370 413
+ 89 142 188 292 389
+  0  89 112 164 553
+  5  49 163 207 533
+  2  59 104 231 420
+239 294 468 505 534
+191 213 447 506 561
+  0 188 318 485 542
+122 271 394 549 576
+% time elapsed: 8.85 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=13455
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=19117
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=280
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=22.16922111209918
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=12390
+%%%mzn-stat: objective=598
+%%%mzn-stat: engineStatisticsNumDecisions=18995
+%%%mzn-stat: engineStatisticsNumConflicts=17
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=56122
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=7187
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.529411764705884
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.4705882352941178
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.235294117647059
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.352941176470589
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=4
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11
+%%%mzn-stat-end
+makespan = 598
+ 17 104 205 301 368
+  0  57 191 367 406
+ 91 142 192 292 389
+  0  92 112 166 550
+  5  54 163 200 532
+  1  59 105 224 450
+239 294 463 505 534
+159 213 432 502 560
+  5 188 354 484 534
+127 277 392 541 568
+% time elapsed: 8.90 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=13520
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=19227
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=280
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=22.34602382066885
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=12557
+%%%mzn-stat: objective=597
+%%%mzn-stat: engineStatisticsNumDecisions=19104
+%%%mzn-stat: engineStatisticsNumConflicts=17
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=56545
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=7228
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.529411764705884
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.4705882352941178
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.235294117647059
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.352941176470589
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=4
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11
+%%%mzn-stat-end
+makespan = 597
+ 20 104 205 301 368
+  0  43 191 367 406
+ 92 142 193 292 389
+  0  78 112 158 552
+  5  49 163 203 530
+  6  59 104 228 447
+239 294 460 505 534
+160 214 465 498 559
+  0 188 351 391 540
+124 271 440 547 574
+% time elapsed: 8.96 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=13576
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=19349
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=280
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=22.55041604217272
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=12724
+%%%mzn-stat: objective=595
+%%%mzn-stat: engineStatisticsNumDecisions=19225
+%%%mzn-stat: engineStatisticsNumConflicts=17
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=57047
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=7277
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.529411764705884
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.4705882352941178
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.235294117647059
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.352941176470589
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=4
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=11
+%%%mzn-stat-end
+makespan = 595
+ 17 104 205 301 368
+  0  37 191 369 408
+ 96 142 193 292 389
+  0  72 112 161 492
+  5  55 163 200 529
+  7  59 105 224 408
+239 294 464 505 534
+159 214 452 501 557
+  2 188 302 389 534
+128 273 438 542 569
+% time elapsed: 9.02 s
+----------
+%%%mzn-stat: 0AutonomousSearchNumBackupCalled=13650
+%%%mzn-stat: 0AutonomousSearchNumPredicatesRemoved=0
+%%%mzn-stat: 0AutonomousSearchNumCalls=19471
+%%%mzn-stat: 0AutonomousSearchNumPredicatesAdded=310
+%%%mzn-stat: 0AutonomousSearchAverageSizeOfHeap=22.70489445842535
+%%%mzn-stat: 0AutonomousSearchNumAssignedPredicatesEncountered=12926
+%%%mzn-stat: objective=593
+%%%mzn-stat: engineStatisticsNumDecisions=19346
+%%%mzn-stat: engineStatisticsNumConflicts=19
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=57545
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=7327
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.789473684210527
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.3157894736842106
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.3684210526315788
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.263157894736842
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=4.526315789473684
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=10.894736842105264
+%%%mzn-stat-end
+makespan = 593
+ 17 104 205 301 368
+  0  52 191 368 407
+ 90 142 191 292 389
+  0  87 112 166 547
+  5  53 163 204 527
+  4  59 104 228 426
+239 294 462 505 534
+191 214 447 499 555
+  4 188 321 389 534
+126 277 437 541 568
+% time elapsed: 9.08 s
+----------
+==========
+% time elapsed: 9.08 s
+%%%mzn-stat: engineStatisticsNumDecisions=19346
+%%%mzn-stat: engineStatisticsNumConflicts=20
+%%%mzn-stat: engineStatisticsNumRestarts=0
+%%%mzn-stat: engineStatisticsNumPropagations=57613
+%%%mzn-stat: engineStatisticsTimeSpentInSolver=7327
+%%%mzn-stat: learnedClauseStatisticsAverageConflictSize=18.789473684210527
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsRecursive=1.3157894736842106
+%%%mzn-stat: learnedClauseStatisticsAverageNumberOfRemovedLiteralsSemantic=3.3684210526315788
+%%%mzn-stat: learnedClauseStatisticsNumUnitClausesLearned=0
+%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength=15.263157894736842
+%%%mzn-stat: learnedClauseStatisticsAverageBacktrackAmount=4.526315789473684
+%%%mzn-stat: learnedClauseStatisticsAverageLbd=10.894736842105264
+%%%mzn-stat-end
